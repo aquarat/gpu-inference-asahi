@@ -234,3 +234,16 @@ location as an argument or an environment variable.
 | [aquarat/mesa](https://github.com/aquarat/mesa) `local-deploy`, `coopmat` | The driver source the RPM was built from; `coopmat` = `local-deploy` + the three cooperative-matrix patches in [mesa/](mesa/). |
 | [aquarat/MNN](https://github.com/aquarat/MNN) | Intended mirror for the MNN branches; empty until a `workflow`-scoped token can push MNN's history (its `.github/workflows` are rejected otherwise). The patches here are the same commits. |
 | [aquarat/fedora-asahi-remix-notes](https://github.com/aquarat/fedora-asahi-remix-notes) | The index of all the Asahi work, with the project page for this thread. |
+
+## Contributing
+
+Contributions are welcome: bug reports, results from other machines, and pull
+requests. Work done with AI coding assistants or agents is welcome too; most
+of this repository was written that way. Please review and test what you
+submit, say in the pull request what you tested it on, and mention the AI tool
+if you used one.
+
+Asahi Linux does not accept generative-AI material in contributions, because
+of its clean-room reverse-engineering requirements
+([policy](https://asahilinux.org/llm-policy/)). If you contribute to Asahi,
+read that policy before you read the code here.
